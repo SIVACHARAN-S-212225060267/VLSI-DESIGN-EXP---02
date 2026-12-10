@@ -1,6 +1,6 @@
 # Ex No: 02 - Design and Simulation of a CMOS AOI21 Complex Gate using EDA Tools
 
-**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** VLSI Design
+**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** 19EC410 - VLSI Design
 
 ## Aim
 To design and simulate the Y = (A + BC)' circuit using Synopsys EDA tools, analyze its electrical characteristics, and study its transient response.
