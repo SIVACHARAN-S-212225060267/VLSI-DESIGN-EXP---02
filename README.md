@@ -105,6 +105,11 @@ Digital waveform (1 ns per character, ▔ = logic 1, ▁ = logic 0)
     Y ▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
 ```
 
+### Simulated waveform
+![Simulated waveform](images/waveform.png)
+
+*Generated from the simulation data in this repository (`simulation_output.txt`, ngspice).*
+
 ## Results
 1. The AOI21 complex gate Y = (A + BC)' was designed using Synopsys EDA tools.
 2. Transient analysis for all 8 input combinations matches the truth table (8/8 PASS).
